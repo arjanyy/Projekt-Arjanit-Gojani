@@ -1,0 +1,1 @@
+16|Palindrome|Is " SHtepia " a palindrome|10|20|Jo

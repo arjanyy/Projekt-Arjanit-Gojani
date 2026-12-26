@@ -1,0 +1,62 @@
+Loaded 3 tasks from tasks.txt
+ACTION OK front
+Could not load native libraries for ScreencastHelper
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/01-task-aktivizimi.png
+ACTION OK text|Demo CRUD|What is 4 + 3?|7|5|20
+ACTION OK button|+ Add Challenge
+ACTION OK row|3
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/07-shtimi.png
+ACTION OK text|Demo CRUD|What is 4 + 4?|8|6|25
+ACTION OK button|OK
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/08a-ndryshimi.png|owner
+ACTION OK button|OK
+ACTION OK button|Edit Task
+ACTION OK row|3
+ACTION OK button|Yes
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/08b-fshirja.png|owner
+ACTION OK button|OK
+ACTION OK button|Delete Task
+ACTION OK text|Swing Demo|127.0.0.1|127.0.0.1
+ACTION OK button|Find Score Server through Coordinator
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/06-krijimi-lojes.png|owner
+ACTION OK button|Start Server
+[Coordinator] SCORE service is at 127.0.0.1
+Task Server started on port 5000 | Game: Swing Demo | Score Server: 127.0.0.1
+[Coordinator] OK Registered as TASK
+ACTION OK button|Start Server
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/01b-task-online.png
+Lira connected from 127.0.0.1
+[Coordinator] SOLVER-Lira joined the system.
+Blerim connected from 127.0.0.1
+[Coordinator] SOLVER-Blerim joined the system.
+Sent 2 tasks to Blerim
+Sent 2 tasks to Lira
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/09-lidhja-e-lojtareve.png
+Lira | Task 1 | Correct! +10 points.
+Blerim | Task 1 | Incorrect! 0 points.
+Blerim | Task 2 | Correct! +15 points.
+Sent 1 tasks to Blerim
+Lira | Task 2 | Time expired! 0 points.
+Sent 1 tasks to Lira
+Player disconnected from 127.0.0.1 | blerim | Connection closed.
+[Coordinator] SOLVER-Blerim left the system (disconnected).
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/19-shkeputja.png
+Lira | Task 3 | Correct! +20 points.
+Lira finished with 30 points.
+[Coordinator] SOLVER-Lira left the system (disconnected).
+Arta connected from 127.0.0.1
+Sent 2 tasks to Arta
+[Coordinator] SOLVER-Arta joined the system.
+Arta | Task 1 | Correct! +10 points.
+Arta | Task 2 | Correct! +15 points.
+Sent 1 tasks to Arta
+Arta | Task 3 | Correct! +20 points.
+Arta finished with 45 points.
+[Coordinator] SOLVER-Arta left the system (disconnected).

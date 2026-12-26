@@ -1,0 +1,35 @@
+ACTION OK text|127.0.0.1|127.0.0.1
+ACTION OK button|Start Leaderboard
+No scores.txt found. Starting with an empty scoreboard.
+===== SCORE SERVER =====
+RMI Registry started on 127.0.0.1:1099
+Waiting for player scores...
+[Coordinator] OK Registered as SCORE
+ACTION OK front
+Could not load native libraries for ScreencastHelper
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/02-score-aktiv.png
+[Coordinator] TASK joined the system.
+[Coordinator] TASK: New game started: Swing Demo
+[Coordinator] SOLVER-Lira joined the system.
+[Coordinator] SOLVER-Blerim joined the system.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Lira | Task 1 | Correct! +10 points.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Blerim | Task 1 | Incorrect! 0 points.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Blerim | Task 2 | Correct! +15 points.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Lira | Task 2 | Time expired! 0 points.
+[Coordinator] SOLVER-Blerim left the system (disconnected).
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Lira | Task 3 | Correct! +20 points.
+Scoreboard updated | Game: Swing Demo::11-12-2026 18:32:44.310 | Player: Lira | Attempt points: 30
+[Coordinator] TASK: Lira finished with 30 points.
+[Coordinator] SOLVER-Lira left the system (disconnected).
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/17-renditja.png
+[Coordinator] SOLVER-Arta joined the system.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Arta | Task 1 | Correct! +10 points.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Arta | Task 2 | Correct! +15 points.
+Validated answer | Swing Demo::11-12-2026 18:32:44.310 | Arta | Task 3 | Correct! +20 points.
+Scoreboard updated | Game: Swing Demo::11-12-2026 18:32:44.310 | Player: Arta | Attempt points: 45
+[Coordinator] TASK: Arta finished with 45 points.
+[Coordinator] SOLVER-Arta left the system (disconnected).
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/17b-renditja-me-dy-rezultate.png
+[Coordinator] TASK left the system (disconnected).

@@ -1,0 +1,17 @@
+ACTION OK text|Arta||127.0.0.1
+ACTION OK button|Join Game
+[Coordinator] TASK service is at 127.0.0.1
+[Coordinator] OK Registered as SOLVER-Arta
+Received task 1
+Received task 2
+Task-1 started.
+Task-2 started.
+ACTION OK submit|0|42
+Sent answer for task 1
+ACTION OK submit|1|elttab
+Sent answer for task 2
+Received task 3
+Task-3 started.
+ACTION OK submit|0|yes
+Sent answer for task 3
+[Coordinator] TASK: Arta finished with 45 points.

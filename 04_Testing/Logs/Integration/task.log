@@ -1,0 +1,155 @@
+Loaded 16 tasks from tasks.txt
+
+===== TASK MANAGEMENT =====
+1. Create a new task
+2. Load default tasks
+3. View all tasks
+4. Start the game
+Choose an option: Default tasks loaded!
+
+===== TASK MANAGEMENT =====
+1. Create a new task
+2. Load default tasks
+3. View all tasks
+4. Start the game
+Choose an option: Default tasks loaded!
+
+===== TASK MANAGEMENT =====
+1. Create a new task
+2. Load default tasks
+3. View all tasks
+4. Start the game
+Choose an option: Coordinator IP (Enter = no coordinator): [Coordinator] SCORE service is at 127.0.0.1
+
+===== TASK SERVER =====
+Server started on port 5000
+Available tasks: 16
+Score Server: 127.0.0.1
+[Coordinator] OK Registered as TASK
+Waiting for players...
+Drops early connected from 127.0.0.1
+Player disconnected from 127.0.0.1 | drops early | Broken pipe
+Arta connected from 127.0.0.1
+[Coordinator] SOLVER-Arta joined the system.
+Sent 2 tasks to Arta
+Beni connected from 127.0.0.1
+Sent 2 tasks to Beni
+[Coordinator] SOLVER-Beni joined the system.
+Task Server error: Name already in use. Choose another name.
+Task Server error: Invalid JSON message.
+Beni | Task 1 | Correct! +20 points.
+Arta | Task 1 | Correct! +20 points.
+Beni | Task 2 | Correct! +15 points.
+Arta | Task 2 | Correct! +15 points.
+Sent 2 tasks to Beni
+Sent 2 tasks to Arta
+Beni | Task 3 | Correct! +10 points.
+Arta | Task 3 | Correct! +10 points.
+Arta | Task 4 | Correct! +20 points.
+Beni | Task 4 | Correct! +20 points.
+Sent 2 tasks to Arta
+Sent 2 tasks to Beni
+Arta | Task 5 | Correct! +15 points.
+Beni | Task 5 | Correct! +15 points.
+Arta | Task 6 | Correct! +10 points.
+Sent 2 tasks to Arta
+Beni | Task 6 | Correct! +10 points.
+Sent 2 tasks to Beni
+Arta | Task 7 | Correct! +15 points.
+Beni | Task 7 | Correct! +15 points.
+Arta | Task 8 | Correct! +20 points.
+Sent 2 tasks to Arta
+Beni | Task 8 | Correct! +20 points.
+Sent 2 tasks to Beni
+Arta | Task 9 | Correct! +15 points.
+Beni | Task 9 | Correct! +15 points.
+Arta | Task 10 | Correct! +10 points.
+Sent 2 tasks to Arta
+Beni | Task 10 | Incorrect! 0 points.
+Sent 2 tasks to Beni
+Arta | Task 11 | Correct! +10 points.
+Arta | Task 12 | Correct! +15 points.
+Sent 2 tasks to Arta
+Beni | Task 11 | Correct! +10 points.
+Beni | Task 12 | Incorrect! 0 points.
+Sent 2 tasks to Beni
+Arta | Task 13 | Correct! +10 points.
+Arta | Task 14 | Correct! +10 points.
+Sent 2 tasks to Arta
+Beni | Task 13 | Correct! +10 points.
+Beni | Task 14 | Correct! +10 points.
+Sent 2 tasks to Beni
+Arta | Task 15 | Correct! +15 points.
+Arta | Task 16 | Correct! +5 points.
+Beni | Task 15 | Correct! +15 points.
+Arta finished with 215 points.
+[Coordinator] SOLVER-Arta left the system (disconnected).
+Beni | Task 16 | Time expired! 0 points.
+Beni finished with 185 points.
+[Coordinator] SOLVER-Beni left the system (disconnected).
+arta connected from 127.0.0.1
+Sent 2 tasks to arta
+[Coordinator] SOLVER-arta joined the system.
+arta | Task 1 | Correct! +20 points.
+arta | Task 2 | Correct! +15 points.
+Sent 2 tasks to arta
+arta | Task 3 | Correct! +10 points.
+arta | Task 4 | Correct! +20 points.
+Sent 2 tasks to arta
+arta | Task 5 | Correct! +15 points.
+arta | Task 6 | Correct! +10 points.
+Sent 2 tasks to arta
+arta | Task 7 | Correct! +15 points.
+arta | Task 8 | Correct! +20 points.
+Sent 2 tasks to arta
+arta | Task 9 | Correct! +15 points.
+arta | Task 10 | Incorrect! 0 points.
+Sent 2 tasks to arta
+arta | Task 11 | Correct! +10 points.
+arta | Task 12 | Correct! +15 points.
+Sent 2 tasks to arta
+arta | Task 13 | Correct! +10 points.
+arta | Task 14 | Correct! +10 points.
+Sent 2 tasks to arta
+arta | Task 15 | Correct! +15 points.
+arta | Task 16 | Correct! +5 points.
+arta finished with 205 points.
+[Coordinator] SOLVER-arta left the system (disconnected).
+[Coordinator] SCORE left the system (disconnected).
+Drita connected from 127.0.0.1
+Score Service unavailable for Drita: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused
+[Coordinator] SOLVER-Drita joined the system.
+Sent 2 tasks to Drita
+Drita | Task 1 | Correct! +20 points.
+Drita | Task 2 | Correct! +15 points.
+Sent 2 tasks to Drita
+Drita | Task 3 | Correct! +10 points.
+Drita | Task 4 | Correct! +20 points.
+Sent 2 tasks to Drita
+Drita | Task 5 | Correct! +15 points.
+Drita | Task 6 | Correct! +10 points.
+Sent 2 tasks to Drita
+Drita | Task 7 | Correct! +15 points.
+Drita | Task 8 | Correct! +20 points.
+Sent 2 tasks to Drita
+Drita | Task 9 | Correct! +15 points.
+Drita | Task 10 | Correct! +10 points.
+Sent 2 tasks to Drita
+Drita | Task 11 | Correct! +10 points.
+Drita | Task 12 | Correct! +15 points.
+Sent 2 tasks to Drita
+Drita | Task 13 | Correct! +10 points.
+Drita | Task 14 | Correct! +10 points.
+Sent 2 tasks to Drita
+Drita | Task 15 | Correct! +15 points.
+Drita | Task 16 | Correct! +5 points.
+Score submission failed for Drita: Connection refused to host: 127.0.0.1; nested exception is: 
+	java.net.ConnectException: Connection refused
+Drita finished with 215 points.
+[Coordinator] SOLVER-Drita left the system (disconnected).
+[Coordinator] SCORE joined the system.
+Pending score delivered for Drita
+[Coordinator] SOLVER-Silent joined the system.
+[Coordinator] SOLVER-Silent left the system (is not responding (no PONG)).
+[Coordinator] SCORE left the system (disconnected).

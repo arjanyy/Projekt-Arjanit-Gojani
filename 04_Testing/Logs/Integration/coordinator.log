@@ -1,0 +1,114 @@
+===== COORDINATOR / GATEWAY =====
+Listening on port 6000
+Waiting for services...
+[18:27:45] Connection from /127.0.0.1:40228
+[18:27:45] Connection from /127.0.0.1:40234
+[18:27:45] 127.0.0.1 asked for SCORE -> not available
+[18:27:45] Unregistered broadcast from 127.0.0.1
+[18:27:45] Connection from /127.0.0.1:40236
+[18:27:45] REGISTERED SCORE from 127.0.0.1
+---- Connected services (1) ----
+  SCORE  ->  127.0.0.1
+--------------------------------
+[18:27:45] Connection from /127.0.0.1:40248
+[18:27:45] 127.0.0.1 asked for SCORE -> 127.0.0.1
+[18:27:45] Connection from /127.0.0.1:40256
+[18:27:45] REGISTERED TASK from 127.0.0.1
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:27:45] Message from TASK: New game started: 11-12-2026 18:27:45.755
+[18:27:45] Connection from /127.0.0.1:40260
+[18:27:45] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:27:46] Connection from /127.0.0.1:40272
+[18:27:46] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:27:46] Connection from /127.0.0.1:40280
+[18:27:46] REGISTERED SOLVER-Arta from 127.0.0.1
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Arta  ->  127.0.0.1
+--------------------------------
+[18:27:46] Connection from /127.0.0.1:40296
+[18:27:46] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:27:46] Connection from /127.0.0.1:40298
+[18:27:46] REGISTERED SOLVER-Beni from 127.0.0.1
+---- Connected services (4) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Arta  ->  127.0.0.1
+  SOLVER-Beni  ->  127.0.0.1
+--------------------------------
+[18:27:46] Message from TASK: Arta finished with 215 points.
+[18:27:46] SOLVER-Arta disconnected
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Beni  ->  127.0.0.1
+--------------------------------
+[18:27:48] Message from TASK: Beni finished with 185 points.
+[18:27:48] SOLVER-Beni disconnected
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:27:49] Connection from /127.0.0.1:40304
+[18:27:49] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:27:49] Connection from /127.0.0.1:40318
+[18:27:49] REGISTERED SOLVER-arta from 127.0.0.1
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-arta  ->  127.0.0.1
+--------------------------------
+[18:27:49] Message from TASK: arta finished with 205 points.
+[18:27:49] SOLVER-arta disconnected
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:27:50] SCORE disconnected
+---- Connected services (1) ----
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:27:50] Connection from /127.0.0.1:40326
+[18:27:50] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:27:50] Connection from /127.0.0.1:40338
+[18:27:50] REGISTERED SOLVER-Drita from 127.0.0.1
+---- Connected services (2) ----
+  TASK  ->  127.0.0.1
+  SOLVER-Drita  ->  127.0.0.1
+--------------------------------
+[18:27:50] Message from TASK: Drita finished with 215 points.
+[18:27:50] SOLVER-Drita disconnected
+---- Connected services (1) ----
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:27:51] Connection from /127.0.0.1:40344
+[18:27:51] REGISTERED SCORE from 127.0.0.1
+---- Connected services (2) ----
+  TASK  ->  127.0.0.1
+  SCORE  ->  127.0.0.1
+--------------------------------
+[18:27:55] Connection from /127.0.0.1:47680
+[18:27:55] REGISTERED SOLVER-Silent from 127.0.0.1
+---- Connected services (3) ----
+  TASK  ->  127.0.0.1
+  SCORE  ->  127.0.0.1
+  SOLVER-Silent  ->  127.0.0.1
+--------------------------------
+[18:28:10] SOLVER-Silent is not responding (no PONG)
+---- Connected services (2) ----
+  TASK  ->  127.0.0.1
+  SCORE  ->  127.0.0.1
+--------------------------------
+[18:28:10] Connection from /127.0.0.1:38286
+[18:28:10] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:28:11] SCORE disconnected
+---- Connected services (1) ----
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:28:11] TASK disconnected
+---- Connected services (0) ----
+--------------------------------

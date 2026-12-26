@@ -1,0 +1,190 @@
+===== DISTRIBUTED TASK BATTLE =====
+Coordinator IP (Enter = no coordinator): [Coordinator] TASK service is at 127.0.0.1
+Enter your name: [Coordinator] OK Registered as SOLVER-Beni
+
+Welcome, Beni!
+Total tasks: 16
+
+========== ROUND 1 ==========
+
+Received task ID: 1
+Category: Mathematics
+Question: How much is 15 + 7?
+Points: 20
+Time: 30 seconds
+
+Received task ID: 2
+Category: Java
+Question: What is the output of 10 % 3?
+Points: 15
+Time: 40 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 1
+Task 1: Correct! +20 points.
+Sent answer for task 2
+Task 2: Correct! +15 points.
+
+========== ROUND 2 ==========
+
+Received task ID: 3
+Category: Logic
+Question: Find the next number: 2, 4, 8, 16, ...
+Points: 10
+Time: 30 seconds
+
+Received task ID: 4
+Category: Algorithms
+Question: What is the worst-case time complexity of Binary Search?
+Points: 20
+Time: 45 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 3
+Task 3: Correct! +10 points.
+Sent answer for task 4
+Task 4: Correct! +20 points.
+
+========== ROUND 3 ==========
+
+Received task ID: 5
+Category: Binary
+Question: Convert binary 1010 to decimal.
+Points: 15
+Time: 40 seconds
+
+Received task ID: 6
+Category: Mathematics
+Question: What is the square root of 144?
+Points: 10
+Time: 30 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 5
+Task 5: Correct! +15 points.
+Sent answer for task 6
+Task 6: Correct! +10 points.
+
+========== ROUND 4 ==========
+
+Received task ID: 7
+Category: Java
+Question: Which keyword is used to inherit a class in Java?
+Points: 15
+Time: 40 seconds
+
+Received task ID: 8
+Category: Logic
+Question: Find the next number: 1, 4, 9, 16, 25, ...
+Points: 20
+Time: 45 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 7
+Task 7: Correct! +15 points.
+Sent answer for task 8
+Task 8: Correct! +20 points.
+
+========== ROUND 5 ==========
+
+Received task ID: 9
+Category: Database
+Question: Which SQL command retrieves data?
+Points: 15
+Time: 20 seconds
+
+Received task ID: 10
+Category: Reverse a String
+Question: Reverse the string "battle".
+Points: 10
+Time: 30 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 9
+Task 9: Correct! +15 points.
+Sent answer for task 10
+Task 10: Incorrect! 0 points.
+
+========== ROUND 6 ==========
+
+Received task ID: 11
+Category: Prime Number
+Question: Is 29 a prime number? Answer yes or no.
+Points: 10
+Time: 30 seconds
+
+Received task ID: 12
+Category: Sort a List
+Question: Sort 7, -2, 5, 1 in ascending order. Separate values with commas.
+Points: 15
+Time: 40 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 11
+Task 11: Correct! +10 points.
+Sent answer for task 12
+Task 12: Incorrect! 0 points.
+
+========== ROUND 7 ==========
+
+Received task ID: 13
+Category: Count Words
+Question: How many words are in "Java sockets connect several distributed services"?
+Points: 10
+Time: 30 seconds
+
+Received task ID: 14
+Category: Palindrome
+Question: Is "level" a palindrome? Answer yes or no.
+Points: 10
+Time: 30 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 13
+Task 13: Correct! +10 points.
+Sent answer for task 14
+Task 14: Correct! +10 points.
+
+========== ROUND 8 ==========
+
+Received task ID: 15
+Category: Arithmetic Expression
+Question: Evaluate (8 + 4) / 3 + 2 * 5.
+Points: 15
+Time: 40 seconds
+
+Received task ID: 16
+Category: Unicode
+Question: Shkruaj "po" me shenjën \ në fund.
+Points: 5
+Time: 2 seconds
+
+Enter task ID and answer.
+Example: 1 22
+Sent answer for task 15
+Task 15: Correct! +15 points.
+[Coordinator] TASK: Arta finished with 215 points.
+[Coordinator] SOLVER-Arta left the system (disconnected).
+
+Time is up for task 16
+Sent answer for task 16 (timeout)
+Time expired! 0 points.
+
+===== GAME FINISHED =====
+Player: Beni
+Total points: 185
+
+====== LEADERBOARD ======
+Game: 11-12-2026 18:27:45.755
+
+1. Arta - 215 points
+2. Beni - 185 points
+=========================
+[Coordinator] TASK: Beni finished with 185 points.

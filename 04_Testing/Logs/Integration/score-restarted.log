@@ -1,0 +1,9 @@
+This computer's IP (Enter = localhost): Coordinator IP (Enter = no coordinator): Loaded scores of 1 games from scores.txt
+===== SCORE SERVER =====
+RMI Registry started on 127.0.0.1:1099
+Waiting for player scores...
+[Coordinator] OK Registered as SCORE
+Scoreboard updated | Game: 11-12-2026 18:27:45.755 | Player: Drita | Attempt points: 215
+Scoreboard updated | Game: Legacy Game | Player: Legacy Player | Attempt points: 42
+[Coordinator] SOLVER-Silent joined the system.
+[Coordinator] SOLVER-Silent left the system (is not responding (no PONG)).

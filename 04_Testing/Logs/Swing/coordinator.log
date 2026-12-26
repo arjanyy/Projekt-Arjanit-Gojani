@@ -1,0 +1,70 @@
+===== COORDINATOR / GATEWAY =====
+Listening on port 6000
+Waiting for services...
+[18:32:35] Connection from /127.0.0.1:34544
+[18:32:36] REGISTERED SCORE from 127.0.0.1
+---- Connected services (1) ----
+  SCORE  ->  127.0.0.1
+--------------------------------
+[18:32:44] Connection from /127.0.0.1:38530
+[18:32:44] 127.0.0.1 asked for SCORE -> 127.0.0.1
+[18:32:44] Connection from /127.0.0.1:38532
+[18:32:44] REGISTERED TASK from 127.0.0.1
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:32:44] Message from TASK: New game started: Swing Demo
+[18:32:49] Connection from /127.0.0.1:38548
+[18:32:49] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:32:49] Connection from /127.0.0.1:38554
+[18:32:49] REGISTERED SOLVER-Lira from 127.0.0.1
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Lira  ->  127.0.0.1
+--------------------------------
+[18:32:49] Connection from /127.0.0.1:38556
+[18:32:49] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:32:49] Connection from /127.0.0.1:38572
+[18:32:49] REGISTERED SOLVER-Blerim from 127.0.0.1
+---- Connected services (4) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Lira  ->  127.0.0.1
+  SOLVER-Blerim  ->  127.0.0.1
+--------------------------------
+[18:32:58] SOLVER-Blerim disconnected
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Lira  ->  127.0.0.1
+--------------------------------
+[18:32:58] Message from TASK: Lira finished with 30 points.
+[18:32:59] SOLVER-Lira disconnected
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:33:03] Connection from /127.0.0.1:42270
+[18:33:03] 127.0.0.1 asked for TASK -> 127.0.0.1
+[18:33:03] Connection from /127.0.0.1:42282
+[18:33:03] REGISTERED SOLVER-Arta from 127.0.0.1
+---- Connected services (3) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+  SOLVER-Arta  ->  127.0.0.1
+--------------------------------
+[18:33:05] Message from TASK: Arta finished with 45 points.
+[18:33:06] SOLVER-Arta disconnected
+---- Connected services (2) ----
+  SCORE  ->  127.0.0.1
+  TASK  ->  127.0.0.1
+--------------------------------
+[18:33:17] TASK disconnected
+---- Connected services (1) ----
+  SCORE  ->  127.0.0.1
+--------------------------------
+[18:33:17] SCORE disconnected
+---- Connected services (0) ----
+--------------------------------

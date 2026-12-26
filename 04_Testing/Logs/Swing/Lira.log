@@ -1,0 +1,30 @@
+ACTION OK text|Lira||127.0.0.1
+ACTION OK front
+Could not load native libraries for ScreencastHelper
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/04-solver-aktivizimi.png
+ACTION OK button|Join Game
+[Coordinator] TASK service is at 127.0.0.1
+[Coordinator] OK Registered as SOLVER-Lira
+[Coordinator] SOLVER-Blerim joined the system.
+Received task 1
+Received task 2
+Task-1 started.
+Task-2 started.
+ACTION OK front
+ACTION OK submit|0|42
+Sent answer for task 1
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/12-pergjigje-e-sakte.png
+Sent answer for task 2 (timeout)
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/14-skadimi.png
+Received task 3
+Task-3 started.
+[Coordinator] SOLVER-Blerim left the system (disconnected).
+ACTION OK submit|0|yes
+Sent answer for task 3
+[Coordinator] TASK: Lira finished with 30 points.
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/16-rezultati-final.png
+ACTION OK front
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/20-loja-vazhdon-renditja-live.png

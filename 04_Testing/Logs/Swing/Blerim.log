@@ -1,0 +1,17 @@
+ACTION OK text|Blerim||127.0.0.1
+ACTION OK button|Join Game
+[Coordinator] TASK service is at 127.0.0.1
+[Coordinator] OK Registered as SOLVER-Blerim
+Received task 1
+Received task 2
+Task-1 started.
+Task-2 started.
+ACTION OK submit|0|wrong
+Sent answer for task 1
+ACTION OK front
+Could not load native libraries for ScreencastHelper
+ACTION OK save|/tmp/taskbattle-swing-evidence-final/13-pergjigje-e-gabuar.png
+ACTION OK submit|1|elttab
+Sent answer for task 2
+Received task 3
+Task-3 started.
